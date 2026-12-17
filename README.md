@@ -1,6 +1,14 @@
-# FanCheck
+<h1 align="center">
+  <img src="fan-check.svg" width="80" height="80" alt=""><br>
+  FanCheck
+</h1>
 
-[English](#english) · [Русский](#русский)
+<p align="center"><a href="#english">English</a> · <a href="#русский">Русский</a></p>
+
+<p align="center">
+  <img src="fancheck-ui.png" width="820" alt="FanCheck: CPU temperature, RPM and PWM for seven fan channels"><br>
+  <em>Sample readings · Демонстрационные показания</em>
+</p>
 
 ## English
 
