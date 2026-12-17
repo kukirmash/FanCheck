@@ -1,0 +1,5 @@
+pre_upgrade() {
+  if [ -f /usr/lib/systemd/system/fancheckd.service ]; then
+    systemctl disable --now fancheckd.service
+  fi
+}

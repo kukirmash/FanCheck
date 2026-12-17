@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Fan Check
+Name[en]=Fan Check
+GenericName=Диагностика вентиляторов
+Comment=Останавливать отдельные вентиляторы, чтобы найти стучащий
+Comment[en]=Stop individual fans to find the one that is knocking
+Exec=fancheck-gui
+Icon=fan-check
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=проверка вентиляторов;вентилятор;кулер;шум;стук;обороты;fan;cooler;noise;rpm;
+StartupNotify=true
+StartupWMClass=ru.multitool.fancheck.Native
